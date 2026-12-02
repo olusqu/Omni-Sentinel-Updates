@@ -1,12 +1,6 @@
 # Omni-Sentinel-Updates
-Update info for the program
+Update info for Sentinel Sculptor: `version.json` is read by the app
+(update check and the About window).
 
-feat(v1.1): artistic workflow & localization update
-
-- Added dynamic brush size control ([ / ] shortcuts + sidebar slider).
-- Implemented Alt-modifier for window panning (resolves tool conflicts).
-- Added 12 language localization support (including Traditional Chinese).
-- Implemented Monitor OSD (On-Screen Display) for multi-screen setups.
-- Fixed Microphone API character encoding for international users.
-- Optimized startup sequence with ML model lazy loading.
-- Enhanced security heartbeat with real-time debugger detection.
+Do not merge a new version into `main` before its installer is on
+Gumroad: every running copy sees the new version at once.
